@@ -31,7 +31,7 @@ This project was developed using the **EZInput** library for responsive keyboard
 
 1. Clone the repository
    ```
-   git clone <your-repo-url>
+   git clone <https://github.com/Yameen6/Space-Shooter-Game-/tree/main>
    ```
 2. Open the solution file (`.sln`) in Visual Studio
 3. Restore NuGet packages (if prompted), including EZInput
